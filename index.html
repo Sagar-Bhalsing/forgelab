@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ForgeLab is a free, practical space for system design and coding interview prep." />
+    <title>ForgeLab — Practice the thinking behind great systems</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement"><span class="pulse-dot"></span><strong>ForgeLab is free to use.</strong> New design prompts every week. <a href="#paths">Explore the library <span>↗</span></a></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="ForgeLab home"><span class="brand-mark">✳</span><span>forge<span class="brand-muted">lab</span></span></a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#paths">Learn</a><a href="#workspace">Practice</a><a href="#roadmap">Roadmaps</a><a href="#why">Why ForgeLab?</a>
+      </nav>
+      <div class="header-actions"><a class="text-button" href="#paths">Browse topics</a><a class="dark-button compact" href="#workspace">Open workspace <span>→</span></a></div>
+      <button class="menu-button" aria-label="Open menu">☰</button>
+    </header>
+
+    <main id="top">
+      <section class="hero section-shell">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> INTERVIEW PREP, WITHOUT THE PAYWALL</div>
+          <h1>Build the habit of <em>thinking</em> like an engineer.</h1>
+          <p class="hero-lede">Structured system design, coding patterns, and hands-on practice for people who learn by making things click.</p>
+          <div class="hero-ctas"><a class="dark-button" href="#paths">Start learning for free <span>→</span></a><a class="outline-button" href="#workspace"><span class="play-icon">▷</span> Take a look inside</a></div>
+          <div class="hero-note"><span class="avatars"><i>R</i><i>A</i><i>S</i></span><span>Join <strong>12,400+</strong> builders practicing this week</span></div>
+        </div>
+        <div class="hero-art" aria-label="A visual preview of the ForgeLab workspace">
+          <div class="art-scribble scribble-one">start simple</div><div class="art-scribble scribble-two">make it survive</div>
+          <div class="workspace-card">
+            <div class="card-top"><span><span class="live-dot"></span> practice / url-shortener</span><span class="mono tiny">04:18</span></div>
+            <div class="card-body">
+              <div class="diagram-label mono">REQUEST FLOW <span>— v1</span></div>
+              <div class="diagram">
+                <div class="node client"><span class="node-icon">◫</span>Client</div><div class="connector arrow">→</div><div class="node api"><span class="node-icon">⌘</span>API</div><div class="connector split">⇢</div>
+                <div class="node column-cache"><span class="node-icon">▧</span>Cache</div><div class="node column-db"><span class="node-icon">▤</span>Database</div>
+                <div class="flow-line"></div>
+              </div>
+              <div class="card-bottom"><span class="tag orange">TRADE-OFF</span><span class="mono tiny">latency ↔ durability</span><span class="status">● saved</span></div>
+            </div>
+          </div>
+          <div class="floating-note"><span class="note-pin">✦</span><strong>Good question.</strong><br />What happens when the cache is stale?</div>
+        </div>
+      </section>
+
+      <section class="proof-band"><div><span class="big-number">39</span><span>system<br />designs</span></div><div><span class="big-number">500<span class="accent">+</span></span><span>coding<br />problems</span></div><div><span class="big-number">100<span class="accent">%</span></span><span>free<br />forever</span></div><div class="proof-copy">Less memorising.<br /><strong>More explaining.</strong></div></section>
+
+      <section class="paths section-shell" id="paths">
+        <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> PICK YOUR NEXT MOVE</div><h2>A learning path that<br /><em>gets out of your way.</em></h2></div><p>Every path is built around the questions interviewers actually ask — with just enough theory to help you make a decision and defend it.</p></div>
+        <div class="path-grid">
+          <article class="path-card path-blue"><div class="path-index">01 <span>START HERE</span></div><div class="path-icon">⌁</div><h3>System design<br />fundamentals</h3><p>Learn to break vague prompts into clear requirements, sensible components, and trade-offs you can explain out loud.</p><a href="#workspace">Follow the path <span>↗</span></a></article>
+          <article class="path-card path-orange"><div class="path-index">02 <span>MAKE IT SOLID</span></div><div class="path-icon">◒</div><h3>Low-level design<br />& machine coding</h3><p>Practice the objects, interfaces, and patterns that turn a rough idea into code that can grow without a rewrite.</p><a href="#workspace">Follow the path <span>↗</span></a></article>
+          <article class="path-card path-lilac"><div class="path-index">03 <span>SHARPEN UP</span></div><div class="path-icon">⌘</div><h3>DSA patterns<br />that stick</h3><p>Stop collecting solutions. Build a pattern library you can recognise, recall, and apply under interview pressure.</p><a href="#workspace">Follow the path <span>↗</span></a></article>
+        </div>
+      </section>
+
+      <section class="workspace-section" id="workspace"><div class="section-shell workspace-inner"><div class="workspace-heading"><div class="eyebrow light"><span class="eyebrow-line"></span> PRACTICE, DON'T JUST READ</div><h2>Turn “I think I get it”<br />into <em>“let me show you.”</em></h2><p>ForgeLab gives you a tiny, focused workspace for the part that actually builds confidence: drawing, testing, and explaining your choices.</p><a class="light-button" href="#roadmap">Explore the workspace <span>→</span></a></div><div class="mini-board"><div class="board-toolbar"><span class="selected-tool">↖</span><span>□</span><span>╱</span><span>T</span><span>⌕</span><span class="toolbar-end">⌁</span></div><div class="board-grid"><span class="board-title">design / ride-sharing</span><div class="board-node n1">Rider app</div><div class="board-node n2">Gateway</div><div class="board-node n3">Trip service</div><div class="board-node n4">Location stream</div><div class="board-line l1"></div><div class="board-line l2"></div><div class="board-line l3"></div><div class="board-sticky">Ask: what<br />fails first?</div></div></div></div></section>
+
+      <section class="roadmap section-shell" id="roadmap"><div class="section-heading compact-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> A LITTLE STRUCTURE HELPS</div><h2>Know what to do<br /><em>on Tuesday night.</em></h2></div><p>Choose a target, follow the sequence, and see progress without turning prep into another productivity project.</p></div><div class="roadmap-row"><div class="roadmap-step"><span class="step-no">01</span><div><strong>Choose your level</strong><p>New grad, mid-level, or making a switch.</p></div><span class="step-arrow">→</span></div><div class="roadmap-step active"><span class="step-no">02</span><div><strong>Follow a focused route</strong><p>Short lessons, real prompts, no filler.</p></div><span class="step-arrow">→</span></div><div class="roadmap-step"><span class="step-no">03</span><div><strong>Practice out loud</strong><p>Make the thinking visible. Build the muscle.</p></div><span class="step-arrow">↗</span></div></div></section>
+
+      <section class="final-cta" id="why"><div class="section-shell final-inner"><span class="final-star">✳</span><h2>Good prep should<br /><em>feel like progress.</em></h2><p>Open a prompt. Draw the first box. Find out what you actually know.</p><a class="dark-button" href="#paths">Start for free <span>→</span></a></div></section>
+    </main>
+
+    <footer class="site-footer section-shell"><a class="brand" href="#top"><span class="brand-mark">✳</span><span>forge<span class="brand-muted">lab</span></span></a><span class="footer-copy">Made for curious engineers · No credit card, ever.</span><div class="footer-links"><a href="#paths">Library</a><a href="#workspace">Workspace</a><a href="#why">About</a></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -8,7 +8,11 @@ This repository contains the original responsive marketing homepage and workspac
 
 ## Run locally
 
-Open `index.html` in a browser, or serve this folder with any static web server.
+Open `forgelab.code-workspace` in VS Code, then open `index.html` in a browser. The Live Server extension can also serve this folder on port 5500.
+
+## Upload to GitHub
+
+Open the project folder in VS Code, use Source Control to initialize or connect the repository, commit the files, and push them to the `forgelab` GitHub repository.
 
 ## Next steps
 
